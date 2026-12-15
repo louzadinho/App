@@ -1,0 +1,16 @@
+MEUS BOTS (Java nativo) - como gerar o APK
+
+OPÇÃO A - Android Studio (computador)
+1. Abra esta pasta no Android Studio e espere o Gradle sincronizar.
+2. Build > Build Bundle(s)/APK(s) > Build APK(s). O arquivo é app-debug.apk.
+
+OPÇÃO B - só com o celular (GitHub)
+1. Crie conta e um repositório novo em github.com.
+2. Envie todos os arquivos desta pasta, incluindo a pasta .github/workflows/build.yml
+   (se o envio ignorar pastas ocultas, use Add file > Create new file e digite
+   .github/workflows/build.yml e cole o conteúdo).
+3. Aba Actions > "Build APK" > aguarde ficar verde > baixe "MeusBots-apk" > descompacte.
+4. Instale o app-debug.apk (permita "apps desconhecidos").
+
+PRIMEIRO USO: abra o app, toque em ⚙ e cole sua chave de API da Anthropic
+(console.anthropic.com). O uso é cobrado na sua conta.
